@@ -43,7 +43,7 @@ export default function Home() {
                 transition={{ duration: 0.5 }}
               >
                 <h1 className="text-4xl md:text-6xl font-extrabold text-black tracking-tight mb-6">
-                  Gérez votre établissement avec <span className="text-sky-500">Garouaschool</span>
+                  Gérez votre établissement avec <span className="text-sky-500">Garouschool</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-10 leading-relaxed">
                   La plateforme tout-en-un révolutionnaire pour simplifier l'administration, 
@@ -122,7 +122,7 @@ export default function Home() {
               Prêt à digitaliser votre institut ?
             </h2>
             <p className="text-sky-100 mb-10 text-lg max-w-2xl mx-auto">
-              Rejoignez les universités et écoles de formation qui font déjà confiance à Garouaschool pour leur gestion quotidienne.
+              Rejoignez les universités et écoles de formation qui font déjà confiance à Garouschool pour leur gestion quotidienne.
             </p>
             <Link to="/login">
               <motion.button

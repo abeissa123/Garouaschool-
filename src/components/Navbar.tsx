@@ -9,7 +9,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <img src="/logo.png" alt="Garouaschool" className="h-12 object-contain" />
+            <img src="/logo.png" alt="Garouschool" className="h-12 object-contain" />
           </Link>
 
           {/* Navigation */}
